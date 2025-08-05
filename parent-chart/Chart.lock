@@ -1,0 +1,6 @@
+dependencies:
+- name: my-subchart
+  repository: file://charts/my-subchart
+  version: 0.1.0
+digest: sha256:cbe3d759d23fed96ca503a045983e49e14ca66a880b1e6c32561560939f17fd2
+generated: "2025-08-05T09:00:27.683241055Z"
